@@ -5,6 +5,10 @@
 
 ## 未着手
 
+### 2026-12-07 ユニの身振り 2 を顔の横で指を立てる形に（66 回目）（いちばん上）
+- Horse-Simulation の art/owners、docs/art/ART_SESSION_NOTE.md の「66 回目」を見てください（b902989）。
+- 口元の指をやめ、顔の横で人差し指を立てる。腕と手だけ描き直し、手や髪を無から生やさない。yuni_base_g2_side.png で 4 案くらい。
+
 ### 2026-10-31 持ち主 → 絵：ユニの手の残骸（いちばん上）
 → 2026-10-31 置いた（art/owners efcc2110）。joy・surprise は手が無く base と同じなので変えていない。
 - Horse-Simulation の `art/owners` の `docs/art/ART_SESSION_NOTE.md` の末尾（64 回目）：ユニの base_g1〜g3・joy・surprise の手のまわりの余分な指・手のかけらを消す。base・sad は OK。
